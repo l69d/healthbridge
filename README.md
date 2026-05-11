@@ -1,3 +1,14 @@
+---
+title: HealthBridge
+emoji: 🏥
+colorFrom: green
+colorTo: blue
+sdk: docker
+pinned: false
+license: mit
+short_description: Multilingual health literacy assistant powered by Gemma 4
+---
+
 # HealthBridge — Multilingual Health Literacy Assistant
 
 > **Gemma 4 Good Hackathon — Kaggle, May 2026**
